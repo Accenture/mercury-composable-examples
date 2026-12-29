@@ -1,6 +1,6 @@
 flow:
   id: 'worker-thread-demo'
-  description: 'Demostrate composable function to encapsulate a worker thread'
+  description: 'Demonstrate composable function to encapsulate a worker thread'
   ttl: 10s
   exception: 'v1.hello.exception'
 

@@ -217,7 +217,7 @@ describe('End-to-end tests', () => {
 
     it('can download file from hello.world', async () => {
         const po = new PostOffice();
-        const line1 = 'Congratulations! If you see this file, this means you have successfully download it from this app.\n\n';
+        const line1 = 'Congratulations! If you see this file, this means you have successfully downloaded it from this app.\n\n';
         const line2 = 'hello world\n';
         const line3 = 'end of file';
         const httpRequest = new AsyncHttpRequest().setMethod('GET');

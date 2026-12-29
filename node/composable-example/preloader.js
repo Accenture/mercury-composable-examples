@@ -194,7 +194,7 @@ function consolidateImportStatements(lines, packageName, indexes) {
         sb += `${cls}, `;
     }
     const consolidated = `${sb.substring(0, sb.length-2)} } from '${packageName}';`;
-    // consolidate multiple import statements from the same package into the first occurance
+    // consolidate multiple import statements from the same package into the first occurrence
     lines[indexes[0]] = consolidated;
     // and delete the duplicated import statements from the same package
     for (let i=1; i < indexes.length; i++) {
