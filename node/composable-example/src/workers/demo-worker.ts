@@ -72,7 +72,7 @@ function getJsPath(currentFilePath: string): string {
  * 
  * This segment will execute when the worker is created by the main thread.
  * 
- * You therefore can encapsulate any existing libraries or open sources libraries that
+ * You therefore can encapsulate any existing libraries or open source libraries that
  * are not ported as pure composable functions.
  */
 if (!isMainThread) {

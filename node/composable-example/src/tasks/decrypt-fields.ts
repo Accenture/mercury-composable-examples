@@ -32,7 +32,7 @@ export class DecryptFields implements Composable {
         // we must obtain the class instance to access private functions
         const po = new PostOffice(evt);
         const self = po.getMyClass() as DecryptFields;
-        // select the fields to encrypt
+        // select the fields to decrypt
         const multiLevels = new MultiLevelMap(dataset);
         const fields = util.split(input['protected_fields'], ", ");
         for (const f of fields) {

@@ -70,7 +70,7 @@ export class HelloWorld implements Composable {
         // create a stream and emulate a file for download
         const stream = new ObjectStreamIO();
         const streamOut = new ObjectStreamWriter(stream.getOutputStreamId());
-        streamOut.write('Congratulations! If you see this file, this means you have successfully download it from this app.\n\n');
+        streamOut.write('Congratulations! If you see this file, this means you have successfully downloaded it from this app.\n\n');
         streamOut.write('hello world\n');
         streamOut.write('end of file');
         streamOut.close();
